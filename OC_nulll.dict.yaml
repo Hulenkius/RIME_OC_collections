@@ -1,6 +1,6 @@
 ---
 name: OC_nulll
-version: "2026.11.21"
+version: "2026.12.21"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -103,8 +103,8 @@ use_preset_vocabulary: true
 𨚴	na*na
 洳	na*na⬅️潮濕
 汝	naq*naʔ
-茹	naq*naʔ⬅️喫
-茹	nah*nah⬅️柔軟；猜度
+茹	naq*naʔ⬅️喫；柔軟
+茹	nah*nah⬅️猜度
 洳	nah*nah⬅️沮洳，低濕之地
 𣹤	nah*nah
 恕	nhah*n̥ah
@@ -167,7 +167,6 @@ use_preset_vocabulary: true
 捨	lhiaq*l̥iaʔ⬅️舍棄
 舍	lhiah*l̥iah
 舎	lhiah*l̥iah
-捨	lhiah*l̥iah
 騇	lhiah*l̥iah
 涻	lhiah*l̥iah
 捨	lhiah*l̥iah⬅️止息
@@ -247,21 +246,20 @@ use_preset_vocabulary: true
 据	ka*ka
 崌	ka*ka
 鶋	ka*ka
-居	ka*ka
 柜	kaq*kaʔ
 矩	kaq*kaʔ
 榘	kaq*kaʔ
 萭	kaq*kaʔ
 據	kah*kah
 踞	kah*kah
-居	kah*kah⬅️名詞、及物動詞；居居，不相親近
+居	kah*kah⬅️名詞、及物；居居，不相親近
 椐	kah*kah
 鋸	kah*kah
 鐻	kah*kah⬅️樂器
 祛	kha*kʰa
 阹	kha*kʰa
 麮	khaq*kʰaʔ
-去	khaq*kʰaʔ⬅️除
+去	khaq*kʰaʔ⬅️除；往
 墟	khaq*kʰaʔ⬅️大丘
 去	khah*kʰah⬅️離
 呿	khah*kʰah
@@ -319,7 +317,6 @@ use_preset_vocabulary: true
 瞿	gwa*gwa⬅️戟類兵器
 衢	gwa*gwa
 躣	gwa*gwa
-鸜	gwa*gwa
 灈	gwa*gwa
 懼	gwah*gwah
 虞	ngwa*ŋwa⬅️官名；選擇；祭名；國名
@@ -347,7 +344,7 @@ use_preset_vocabulary: true
 䣁	waq*waʔ
 瑀	waq*waʔ
 芋	wah*wah
-雨	wah*wah⬅️及物動詞
+雨	wah*wah⬅️及物
 羽	wah*wah⬅️箭杆上的翎毛
 雩	wah*wah⬅️虹
 吁	wha*ẘa
@@ -358,7 +355,7 @@ use_preset_vocabulary: true
 詡	whaq*ẘaʔ
 訏	whaq*ẘaʔ⬅️訏訏，廣大
 冔	whaq*ẘaʔ
-訏	whah*ẘah⬅️大
+訏	whah*ẘah⬅️大；虛夸；洵訏，樂貌
 於	qa*ʔa
 淤	qah*ʔah⬅️動詞
 閼	qah*ʔah⬅️遏制；單閼
@@ -377,7 +374,7 @@ use_preset_vocabulary: true
 潴	tra*tra
 瀦	tra*tra
 貯	traq*traʔ
-褚	traq*traʔ⬅️棺飾
+褚	traq*traʔ⬅️棺飾；綿衣
 𤲑	traq*traʔ
 著	trah*trah⬅️顯著；成就；記載；次序
 箸	trah*trah
@@ -417,20 +414,20 @@ use_preset_vocabulary: true
 助	dzrah*dzrah⬅️支持，促進；助長；助法，一種勞役租賦制度
 耡	dzrah*dzrah
 麆	dzrah*dzrah
-疋	sra*sra
+疋	sra*sra⬅️疏
 疏	sra*sra
 疎	sra*sra
 踈	sra*sra
 梳	sra*sra
 蔬	sra*sra
 疏	srah*srah⬅️疏通意旨的文字。謂分條記錄或分條陳述
-除	lra*lra⬅️使動
+除	lra*lra⬅️使動；名詞
 篨	lra*lra
 蒢	lra*lra
 杼	lraq*lraʔ⬅️機杼；削尖；帝
 伃	lraq*lraʔ⬅️帝杼
 芧	lraq*lraʔ⬅️三棱草
-除	lrah*lrah⬅️自動，避免；賜予；經過，過去
+除	lrah*lrah⬅️自動，離去、流逝、更替
 攄	rha*r̥a
 莒	kraq*kraʔ
 筥	kraq*kraʔ
@@ -466,13 +463,13 @@ use_preset_vocabulary: true
 蓴	b'aq*bˤaʔ⬅️簿
 蒲	b'aq*bˤaʔ⬅️蒲柳，即水楊
 步	b'ah*bˤah
-薄	b'ah*bˤah⬅️動詞
+薄	b'ah*bˤah⬅️減損；輕視，動詞
 捕	b'ah*bˤah
 哺	b'ah*bˤah
 嫫	m'a*mˤa
 𡠜	m'a*mˤa
 膜	m'a*mˤa⬅️拜
-莽	m'aq*mˤaʔ⬅️草叢；茂盛
+莽	m'aq*mˤaʔ⬅️野草；茂盛
 募	m'aq*mˤaʔ
 莫	m'ah*mˤah⬅️暮；晚；昏暗
 暮	m'ah*mˤah
@@ -502,25 +499,25 @@ use_preset_vocabulary: true
 芏	th'aq*tʰˤaʔ
 徒	d'a*dˤa
 跿	d'a*dˤa
-圖	d'a*dˤa⬅️不及物，描繪；圖畫；思慮；謀取
+圖	d'a*dˤa⬅️名詞，圖畫；及物，圖謀；思慮；審查
 瘏	d'a*dˤa
 屠	d'a*dˤa
 䣝	d'a*dˤa
 杜	d'aq*dˤaʔ
-圖	d'aq*dˤaʔ⬅️及物，規劃；謀求
+圖	d'aq*dˤaʔ⬅️及物，籌劃；名詞，規劃
 靯	d'aq*dˤaʔ
 度	d'ah*dˤah
 渡	d'ah*dˤah
-圖	d'ah*dˤah⬅️名詞，意圖，計策；抱負
+圖	d'ah*dˤah⬅️名詞，企圖；不及物，應對
 奴	n'a*nˤa
 砮	n'a*nˤa
 帑	n'a*nˤa
 孥	n'a*nˤa
 駑	n'a*nˤa
 弩	n'aq*nˤaʔ
-怒	n'aq*nˤaʔ⬅️氣勢強盛，威勢勃發；激怒；努
+怒	n'aq*nˤaʔ
 笯	n'ah*nˤah
-怒	n'ah*nˤah⬅️憤；譴責
+怒	n'ah*nˤah⬅️憤怒
 租	ts'a*tsˤa
 蒩	ts'a*tsˤa
 祖	ts'aq*tsˤaʔ
@@ -548,8 +545,7 @@ use_preset_vocabulary: true
 嗉	s'ah*sˤah
 塗	l'a*lˤa
 荼	l'a*lˤa
-涂	l'a*lˤa
-途	l'a*lˤa
+涂	l'a*lˤa⬅️泥濘，堵塞
 蒤	l'a*lˤa
 嵞	l'a*lˤa
 鵌	l'a*lˤa
@@ -559,7 +555,8 @@ use_preset_vocabulary: true
 菟	l'a*lˤa⬅️於菟，虎
 筡	l'a*lˤa
 斁	l'ah*lˤah⬅️敗壞
-途	l'ah*lˤah⬅️途徑，路途
+途	l'ah*lˤah
+涂	l'ah*lˤah⬅️路途
 㻌	lh'a*l̥ˤa
 稌	lh'aq*l̥ˤaʔ
 兔	lh'ah*l̥ˤah
@@ -616,7 +613,7 @@ use_preset_vocabulary: true
 賈	k'aq*kˤaʔ
 蠱	k'aq*kˤaʔ
 䀇	k'aq*kˤaʔ
-故	k'aq*kˤaʔ⬅️事；故交
+故	k'aq*kˤaʔ⬅️事
 苦	k'aq*kˤaʔ⬅️粗劣；止息
 楛	k'aq*kˤaʔ⬅️粗劣
 固	k'ah*kˤah
@@ -744,7 +741,7 @@ use_preset_vocabulary: true
 誤	ngw'aq*ŋwˤaʔ
 悞	ngw'aq*ŋwˤaʔ
 雽	w'aq*wˤaʔ
-於	q'a*ʔˤa
+於	q'a*ʔˤa⬅️歎詞，同“烏”
 歍	q'a*ʔˤa
 烏	q'a*ʔˤa
 嗚	q'a*ʔˤa
@@ -793,7 +790,7 @@ use_preset_vocabulary: true
 齇	ts'ra*tsˤra
 苴	ts'raq*tsˤraʔ⬅️土苴；木名
 詐	ts'rah*tsˤrah
-苴	dz'ra*dzˤra⬅️枯草
+苴	dz'ra*dzˤra⬅️水中浮草
 䣜	dz'ra*dzˤra
 乍	dz'rah*dzˤrah
 咋	dz'rah*dzˤrah
@@ -860,7 +857,7 @@ use_preset_vocabulary: true
 胯	khw'rah*kʰwˤrah
 跨	khw'rah*kʰwˤrah
 槬	gw'rah*gwˤrah
-獲	gw'rah*gwˤrah
+獲	gw'rah*gwˤrah⬅️爭得
 擭	gw'rah*gwˤrah
 華	w'ra*wˤra⬅️開花；華美；山
 嘩	w'ra*wˤra
@@ -892,7 +889,7 @@ use_preset_vocabulary: true
 昉	pangq*paŋʔ
 旊	pangq*paŋʔ
 舫	pangq*paŋʔ
-方	pangq*paŋʔ
+方	pangq*paŋʔ⬅️舫
 紡	pangq*paŋʔ⬅️紡紗；捆縛
 放	pangh*paŋh⬅️流放；釋放；放下；廢棄
 芳	phang*pʰaŋ
@@ -988,7 +985,7 @@ use_preset_vocabulary: true
 穰	nang*naŋ
 瀼	nang*naŋ
 禳	nang*naŋ
-讓	nang*naŋ⬅️謙讓的品德
+讓	nang*naŋ⬅️及物，推辭；責讓
 鬤	nang*naŋ
 儴	nang*naŋ
 𨟚	nang*naŋ
@@ -997,7 +994,7 @@ use_preset_vocabulary: true
 壤	nangq*naŋʔ
 蠰	nangq*naŋʔ⬅️蠰谿
 攘	nangq*naŋʔ⬅️紛亂
-讓	nangh*naŋh⬅️謙讓、辭讓；責讓；款待；禮儀式
+讓	nangh*naŋh⬅️不及物、名詞，謙讓、禮儀式
 若	nak*nak
 鄀	nak*nak
 箬	nak*nak
@@ -1226,7 +1223,7 @@ use_preset_vocabulary: true
 旺	wangh*waŋh
 王	wangh*waŋh⬅️稱王；興盛
 貺	whang*ẘaŋ
-怳	whangq*ẘaŋʔ
+怳	whangq*ẘaŋʔ⬅️失意；惝怳
 況	whangh*ẘaŋh
 軦	whangh*ẘaŋh
 央	qang*ʔaŋ
@@ -1262,7 +1259,7 @@ use_preset_vocabulary: true
 脹	trangh*traŋh
 帳	trangh*traŋh
 張	trangh*traŋh⬅️膨脹；張揚
-著	trak*trak⬅️放置；填充；穿、戴
+著	trak*trak⬅️附著，放置；填充
 𣃈	trak*trak⬅️鐯
 𩁥	trak*trak⬅️鐯
 鐯	trak*trak
@@ -1280,7 +1277,7 @@ use_preset_vocabulary: true
 長	drangh*draŋh⬅️多餘；長度
 杖	drangh*draŋh⬅️執持；依仗
 仗	drangh*draŋh⬅️執持；依仗
-著	drak*drak⬅️已附；已置；殷商酒器
+著	drak*drak⬅️貼近；殷商酒器；接頭處
 蓆	drak*drak
 孃	nrang*nraŋ
 釀	nrangh*nraŋh
@@ -1393,7 +1390,7 @@ use_preset_vocabulary: true
 汒	m'ang*mˤaŋ
 茫	m'ang*mˤaŋ
 邙	m'ang*mˤaŋ
-莽	m'angq*mˤaŋʔ⬅️無邊際
+莽	m'angq*mˤaŋʔ⬅️草叢；無邊際
 漭	m'angq*mˤaŋʔ
 蟒	m'angq*mˤaŋʔ
 莫	m'ak*mˤak
@@ -1412,7 +1409,7 @@ use_preset_vocabulary: true
 䀮	mh'ang*m̥ˤaŋ
 謊	mh'angq*m̥ˤaŋʔ
 慌	mh'angq*m̥ˤaŋʔ⬅️恍
-怳	mh'angq*m̥ˤaŋʔ
+怳	mh'angq*m̥ˤaŋʔ⬅️恍
 恍	mh'angq*m̥ˤaŋʔ
 𡧽	mh'angq*m̥ˤaŋʔ
 當	t'ang*tˤaŋ
@@ -1455,6 +1452,7 @@ use_preset_vocabulary: true
 臧	ts'ang*tsˤaŋ
 贓	ts'ang*tsˤaŋ
 葬	ts'ang*tsˤaŋ
+藏	ts'ang*tsˤaŋ⬅️贓
 作	ts'ak*tsˤak
 迮	ts'ak*tsˤak
 柞	ts'ak*tsˤak
@@ -1470,7 +1468,7 @@ use_preset_vocabulary: true
 棤	tsh'ak*tsʰˤak
 藏	dz'ang*dzˤaŋ⬅️隱藏；儲藏
 奘	dz'angq*dzˤaŋʔ
-藏	dz'angh*dzˤaŋh⬅️儲存東西的地方；寶藏；內藏
+藏	dz'angh*dzˤaŋh⬅️儲存東西的地方；寶藏；內臟
 臟	dz'angh*dzˤaŋh
 怍	dz'ak*dzˤak
 酢	dz'ak*dzˤak⬅️酬
@@ -1580,7 +1578,7 @@ use_preset_vocabulary: true
 魧	g'ang*gˤaŋ
 亢	g'ang*gˤaŋ⬅️喉嚨
 沆	g'angq*gˤaŋʔ
-行	g'angh*gˤaŋh⬅️輩分
+行	g'angh*gˤaŋh⬅️輩分；行行，剛強負氣貌
 涸	g'ak*gˤak
 貉	g'ak*gˤak
 狢	g'ak*gˤak
@@ -1678,13 +1676,13 @@ use_preset_vocabulary: true
 迫	p'rak*pˤrak
 募	p'rak*pˤrak⬅️水名
 佰	p'rak*pˤrak
-亨	ph'rang*pʰˤraŋ⬅️烹；祭鬼神；奉事；享孝
+亨	ph'rang*pʰˤraŋ⬅️烹
 享	ph'rang*pʰˤraŋ⬅️祭鬼神；奉事；享孝
 烹	ph'rang*pʰˤraŋ
 魄	ph'rak*pʰˤrak
 拍	ph'rak*pʰˤrak
 珀	ph'rak*pʰˤrak
-彭	b'rang*bˤraŋ⬅️彭彭，強壯
+彭	b'rang*bˤraŋ⬅️專名；彭彭，強壯
 蒡	b'rang*bˤraŋ
 榜	b'rang*bˤraŋ⬅️矯正弓弩的器具；刑
 搒	b'rang*bˤraŋ
@@ -1834,7 +1832,6 @@ use_preset_vocabulary: true
 晢	tas*tas
 晣	tas*tas
 晰	tas*tas
-迣	tas*tas⬅️遮攔
 誃	stajq*stajʔ
 侈	thajq*tʰajʔ
 袲	thajq*tʰajʔ
@@ -1865,8 +1862,6 @@ use_preset_vocabulary: true
 椸	laj*laj
 酏	laj*laj
 𨠑	laj*laj
-釶	laj*laj
-鉇	laj*laj
 施	laj*laj⬅️斜；大尺
 暆	laj*laj
 蛇	laj*laj⬅️委蛇
@@ -1906,6 +1901,8 @@ use_preset_vocabulary: true
 洩	slas*slas⬅️泄
 蛇	mliaj*mliaj
 虵	mliaj*mliaj
+釶	mliaj*mliaj
+鉇	mliaj*mliaj
 舐	mlajq*mlajʔ
 𦧇	mlajq*mlajʔ
 咶	mlajq*mlajʔ
@@ -2051,7 +2048,7 @@ use_preset_vocabulary: true
 扡	lrajq*lrajʔ
 彘	lras*lras⬅️豬
 胣	lhrajq*l̥rajʔ
-迣	lhras*l̥ras⬅️超越
+迣	lhras*l̥ras
 螭	rhaj*r̥aj
 羈	kraj*kraj
 羇	kraj*kraj
@@ -2106,7 +2103,7 @@ use_preset_vocabulary: true
 那	n'aj*nˤaj⬅️安閑；奈何
 難	n'aj*nˤaj⬅️茂盛
 㔮	n'aj*nˤaj
-儺	n'ajq*nˤajʔ⬅️猗儺，柔美、柔順
+儺	n'ajq*nˤajʔ⬅️行動有節奏；猗儺，柔美、柔順
 奈	n'as*nˤas
 柰	n'as*nˤas
 左	ts'ajq*tsˤajʔ
@@ -2293,7 +2290,7 @@ use_preset_vocabulary: true
 賁	palh*parh⬅️卦
 番	phal*pʰar
 潘	phal*pʰar⬅️淘米水
-幡	phal*pʰar⬅️翻覆；翻動；輕率
+幡	phal*pʰar
 繁	bal*bar⬅️繁雜；盛大；國名
 蕃	bal*bar
 燔	bal*bar
@@ -2345,7 +2342,7 @@ use_preset_vocabulary: true
 宣	whal*ẘar
 瑄	whal*ẘar
 𧡢	whal*ẘar
-戟	qalq*ʔarʔ
+戟	qalq*ʔarʔ⬅️匽戟
 番	p'al*pˤar⬅️番番，勇武
 旛	p'al*pˤar
 碆	p'al*pˤar
@@ -2381,14 +2378,14 @@ use_preset_vocabulary: true
 彈	d'alh*dˤarh⬅️彈弓
 那	n'al*nˤar⬅️多
 難	n'al*nˤar⬅️困難；敬慎
-儺	n'alq*nˤarʔ
+儺	n'al*nˤar⬅️祭
 難	n'alh*nˤarh
 灘	nh'al*n̥ˤar
 歎	nh'al*n̥ˤar
 嘆	nh'al*n̥ˤar
-漢	nh'al*n̥ˤar
 熯	nh'alq*n̥ˤarʔ⬅️乾枯
 暵	nh'alq*n̥ˤarʔ
+漢	nh'alh*n̥ˤarh
 乾	k'al*kˤar⬅️燥；竭
 漧	k'al*kˤar
 竿	k'al*kˤar
@@ -2425,7 +2422,7 @@ use_preset_vocabulary: true
 翻	phan*pʰan
 拚	phan*pʰan⬅️翻
 犿	phan*pʰan
-幡	phan*pʰan
+幡	phan*pʰan⬅️翻覆；翻動；輕率
 噃	phan*pʰan
 反	phan*pʰan⬅️反案
 嬎	phanh*pʰanh
@@ -2442,7 +2439,7 @@ use_preset_vocabulary: true
 𨆌	ban*ban
 𨟄	ban*ban
 飯	banq*banʔ⬅️動詞，進食；飯含
-反	banh*banh⬅️反面；反叛
+反	banh*banh⬅️反面；反叛；摧毀
 罰	bat*bat
 藅	bat*bat
 伐	bat*bat
@@ -2520,7 +2517,7 @@ use_preset_vocabulary: true
 蜒	lan*lan
 筵	lan*lan
 郔	lan*lan
-衍	lan*lan⬅️沼澤；山坡
+衍	lan*lan⬅️沼澤；山坡；祭名
 埏	lan*lan⬅️墓道
 𧊔	lanq*lanʔ
 綖	lanh*lanh
@@ -2829,7 +2826,7 @@ use_preset_vocabulary: true
 帴	s'anh*sˤanh⬅️披肩
 𥻦	s'at*sˤat
 㝮	s'at*sˤat
-殺	s'at*sˤat⬅️散落；守城據點；乾枯
+殺	s'at*sˤat⬅️散落；守城據點；流放；乾枯
 蔡	s'at*sˤat⬅️減少；流放
 䌨	s'at*sˤat
 聅	l'an*lˤan
@@ -2847,7 +2844,6 @@ use_preset_vocabulary: true
 讕	r'anq*rˤanʔ
 連	r'anh*rˤanh⬅️釋；去掉
 剌	r'at*rˤat
-瘌	r'at*rˤat
 闌	C.r'an*C.rˤan
 欄	C.r'an*C.rˤan
 攔	C.r'an*C.rˤan
@@ -2951,7 +2947,6 @@ use_preset_vocabulary: true
 堨	q'at*ʔˤat
 齃	q'at*ʔˤat
 眢	qw'an*ʔwˤan
-般	p'ran*pˤran⬅️般師
 螌	p'ran*pˤran
 班	p'ran*pˤran
 斑	p'ran*pˤran
@@ -2989,7 +2984,7 @@ use_preset_vocabulary: true
 葌	k'ran*kˤran
 蕑	k'ran*kˤran⬅️蘭
 諫	k'ranq*kˤranʔ
-簡	k'ranq*kˤranʔ⬅️大；簡簡，和樂
+簡	k'ranq*kˤranʔ⬅️大；和樂；剛直
 澗	k'ranh*kˤranh
 鬜	kh'ran*kʰˤran
 楬	kh'rat*kʰˤrat⬅️樂器；無裝飾
@@ -3088,6 +3083,7 @@ use_preset_vocabulary: true
 孅	tsham*tsʰam
 塹	tshamh*tsʰamh
 妾	tshap*tsʰap
+唼	tshap*tsʰap⬅️讒言
 漸	dzamq*dzamʔ⬅️逐漸、漸進、加重；條件、前提；疏導；次序；卦名
 蔪	dzamq*dzamʔ
 捷	dzap*dzap
@@ -3101,12 +3097,12 @@ use_preset_vocabulary: true
 剡	lamq*lamʔ
 琰	lamq*lamʔ
 棪	lamq*lamʔ
+淡	lamq*lamʔ⬅️淡淡，水流平滿貌
 豔	lamh*lamh
 艷	lamh*lamh
 焱	lamh*lamh
 燄	lamh*lamh
-淡	lamh*lamh⬅️淡淡，水流平滿貌；澹淡，水波動蕩貌
-鹽	lamh*lamh⬅️用鹽醃物；艷，羨慕
+鹽	lamh*lamh⬅️用鹽醃物
 葉	lap*lap
 鍱	lap*lap
 揲	lap*lap⬅️箕舌
@@ -3220,7 +3216,7 @@ use_preset_vocabulary: true
 薝	t'amq*tˤamʔ
 黵	t'amq*tˤamʔ
 擔	t'amh*tˤamh⬅️所擔
-簷	t'amh*tˤamh⬅️舉；所擔；量詞，猶“石”
+簷	t'amh*tˤamh⬅️舉；量詞，猶“石”
 憺	d'amq*dˤamʔ
 澹	d'amh*dˤamh
 詹	d'amh*dˤamh⬅️滿足
@@ -3293,7 +3289,7 @@ use_preset_vocabulary: true
 芟	s'ramh*sˤramh⬅️鐮刀
 翣	s'rap*sˤrap
 翜	s'rap*sˤrap
-唼	s'rap*sˤrap
+唼	s'rap*sˤrap⬅️爭食
 監	k'ram*kˤram
 鑒	k'ramh*kˤramh
 鑑	k'ramh*kˤramh
@@ -3391,7 +3387,7 @@ use_preset_vocabulary: true
 爍	lhawk*l̥awk
 鑠	lhawk*l̥awk
 櫟	lhawk*l̥awk⬅️晉地；楚地
-笑	lhaw*l̥aw⬅️嘲笑
+笑	lhaw*l̥aw⬅️嘲笑，及物
 笑	lhawh*l̥awh
 燎	raw*raw
 燎	rawh*rawh⬅️美好
@@ -3424,7 +3420,6 @@ use_preset_vocabulary: true
 虐	ngawk*ŋawk
 瘧	ngawk*ŋawk
 囂	nghaw*ŋ̊aw
-䖀	nghaw*ŋ̊aw
 虈	nghaw*ŋ̊aw
 謔	nghawk*ŋ̊awk
 枵	haw*haw
@@ -3440,7 +3435,7 @@ use_preset_vocabulary: true
 訞	qaw*ʔaw
 殀	qawq*ʔawʔ
 夭	qawq*ʔawʔ⬅️夭折；災禍；摧折，傷害；夭紹，輕盈多姿貌
-朝	traw*traw⬅️朝日；初始；日、天
+朝	traw*traw⬅️早晨
 怊	thraw*tʰraw
 超	thraw*tʰraw
 踔	thrawk*tʰrawk
@@ -3528,7 +3523,7 @@ use_preset_vocabulary: true
 濼	r'awk*rˤawk
 擽	r'awk*rˤawk
 高	k'aw*kˤaw
-膏	k'aw*kˤaw⬅️滋潤；甘美
+膏	k'aw*kˤaw⬅️脂肪
 鶮	k'aw*kˤaw⬅️地名
 槀	k'awq*kˤawʔ
 稾	k'awq*kˤawʔ
@@ -3536,7 +3531,7 @@ use_preset_vocabulary: true
 藁	k'awq*kˤawʔ
 杲	k'awq*kˤawʔ
 高	k'awh*kˤawh⬅️尊崇；超越；清高；高度
-膏	k'awh*kˤawh⬅️脂肪
+膏	k'awh*kˤawh⬅️滋潤
 縞	k'awh*kˤawh
 槁	kh'awq*kʰˤawʔ
 薧	kh'awq*kʰˤawʔ
@@ -3615,6 +3610,7 @@ use_preset_vocabulary: true
 卓	th'rawk*tʰˤrawk⬅️卓鷙，謂行爲乖戾獨特
 淖	d'rawk*dˤrawk
 梢	s'raw*sˤraw
+萷	s'raw*sˤraw
 旓	s'raw*sˤraw
 蛸	s'raw*sˤraw⬅️蠨蛸，即蟢子
 濯	l'rawk*lˤrawk⬅️濯濯，光明、清朗、肥澤、光禿
@@ -3668,7 +3664,7 @@ use_preset_vocabulary: true
 諀	pheq*pʰeʔ
 吡	pheq*pʰeʔ
 譬	pheh*pʰeh
-埤	be*be
+埤	be*be⬅️厚重
 脾	be*be
 裨	be*be⬅️禮服；小
 蜱	be*be
@@ -3678,6 +3674,7 @@ use_preset_vocabulary: true
 痺	be*be
 庳	beq*beʔ
 婢	beq*beʔ
+埤	beq*beʔ⬅️低窪潮濕處
 避	beh*beh
 敝	bes*bes
 幣	bes*bes
@@ -3706,7 +3703,7 @@ use_preset_vocabulary: true
 翨	steh*steh
 啻	steh*steh
 痸	thes*tʰes
-提	de*de
+提	de*de⬅️提提，鳥群聚貌
 軝	de*de
 軧	de*de
 禔	de*de
@@ -3738,7 +3735,6 @@ use_preset_vocabulary: true
 雌	tshe*tsʰe
 姕	tshe*tsʰe⬅️姕妓，婦女貌；一說婦女不美
 此	tsheq*tsʰeʔ
-泚	tsheq*tsʰeʔ
 跐	tsheq*tsʰeʔ
 𧺼	tsheq*tsʰeʔ
 佌	tsheq*tsʰeʔ
@@ -3765,7 +3761,7 @@ use_preset_vocabulary: true
 易	le*le⬅️和悅
 螔	le*le
 匜	le*le
-易	leh*leh⬅️容易、平易；輕易、輕率；蔓延；整治；地名
+易	leh*leh⬅️容易、平易；輕易、輕率；整治；地名
 曳	les*les
 勩	les*les
 枻	les*les
@@ -3878,7 +3874,7 @@ use_preset_vocabulary: true
 伎	gre*gre
 技	greq*greʔ
 芰	greh*greh
-鬾	greh*greh⬅️壽衣
+鬾	greh*greh⬅️一種佩飾
 厓	ngre*ŋre
 崖	ngre*ŋre
 涯	ngre*ŋre
@@ -3902,6 +3898,7 @@ use_preset_vocabulary: true
 鞮	t'e*tˤe
 堤	t'e*tˤe
 隄	t'e*tˤe
+提	t'eq*tˤeʔ⬅️斷；投擲
 帝	t'eh*tˤeh
 諦	t'eh*tˤeh
 蔕	t'es*tˤes
@@ -3934,7 +3931,6 @@ use_preset_vocabulary: true
 濔	n'eq*nˤeʔ⬅️濔濔，多
 泚	tsh'eq*tsʰˤeʔ
 玼	tsh'eq*tsʰˤeʔ
-蔡	tsh'es*tsʰˤes⬅️草
 鮆	dz'eq*dzˤeʔ
 撕	s'e*sˤe
 𢪬	s'e*sˤe
@@ -4127,7 +4123,7 @@ use_preset_vocabulary: true
 娃	q're*ʔˤre
 唲	q're*ʔˤre⬅️唲嘔
 阸	q'reh*ʔˤreh
-阨	q'reh*ʔˤreh⬅️困窘；扼制
+阨	q'reh*ʔˤreh⬅️困窘；狹
 洼	qw're*ʔwˤre
 窐	qw're*ʔwˤre
 漥	qw're*ʔwˤre
@@ -4161,11 +4157,11 @@ use_preset_vocabulary: true
 萆	bek*bek⬅️雨衣；甲胄
 名	meng*meŋ
 名	mengh*meŋh⬅️命名
-正	teng*teŋ⬅️謂詞
+正	teng*teŋ
 征	teng*teŋ
 鉦	teng*teŋ
 整	tengq*teŋʔ
-正	tengh*teŋh⬅️動詞，匡正、制止；自正
+正	tengh*teŋh⬅️動詞，匡正；自正
 政	tengh*teŋh
 証	tengh*teŋh
 隻	tek*tek
@@ -4174,8 +4170,8 @@ use_preset_vocabulary: true
 城	deng*deŋ
 誠	deng*deŋ
 郕	deng*deŋ
-盛	deng*deŋ⬅️盛大；華美；極、甚
-盛	dengh*deŋh⬅️眾多，豐盛；稱讚
+盛	deng*deŋ⬅️盛大；華美；極、甚；盛放
+盛	dengh*deŋh⬅️豐盛；稱讚
 晟	dengh*deŋh
 精	tseng*tseŋ
 菁	tseng*tseŋ
@@ -4338,12 +4334,12 @@ use_preset_vocabulary: true
 荆	kreng*kreŋ
 荊	kreng*kreŋ
 蟼	kreng*kreŋ
-敬	kreng*kreŋ⬅️戒慎，慎重，不及物動詞、形容詞
+敬	kreng*kreŋ⬅️戒慎，慎重，不及物、形容詞
 警	krengq*kreŋʔ
 䜘	krengq*kreŋʔ
 儆	krengq*kreŋʔ
 憼	krengq*kreŋʔ
-敬	krengh*kreŋh⬅️敬重，及物動詞；謙辭
+敬	krengh*kreŋh⬅️敬重，及物；謙辭
 𨒅	khrek*kʰrek⬅️𨒅曲：曲折，屈曲
 檠	greng*greŋ
 擏	greng*greŋ⬅️檠
@@ -4407,10 +4403,10 @@ use_preset_vocabulary: true
 葶	t'engq*tˤeŋʔ⬅️葶䔭
 靪	t'engq*tˤeŋʔ
 顁	t'engh*tˤeŋh
-定	t'engh*tˤeŋh⬅️星名，即營室；額頭
+定	t'engh*tˤeŋh⬅️星名，即營室；額頭；熟肉
 錠	t'engh*tˤeŋh
 滴	t'ek*tˤek
-適	t'ek*tˤek⬅️滿足；美善；歸順；辟領；作主；親厚
+適	t'ek*tˤek⬅️美善；歸順；辟領；作主；親厚
 蹢	t'ek*tˤek
 嫡	t'ek*tˤek
 甋	t'ek*tˤek
@@ -4460,7 +4456,7 @@ use_preset_vocabulary: true
 鉒	l'engq*lˤeŋʔ⬅️鋌
 廷	l'engh*lˤeŋh⬅️朝廷
 荻	l'ek*lˤek
-翟	l'ek*lˤek⬅️羽飾的衣服、車子等
+翟	l'ek*lˤek⬅️羽飾的衣服等
 聽	lh'eng*l̥ˤeŋ
 䇸	lh'eng*l̥ˤeŋ
 䋼	lh'eng*l̥ˤeŋ
@@ -4705,7 +4701,6 @@ use_preset_vocabulary: true
 楩	ben*ben
 緶	ben*ben
 平	ben*ben⬅️辨
-楩	benq*benʔ
 䡢	benq*benʔ
 便	benh*benh⬅️有利；適宜；便捷
 媔	men*men
@@ -4736,11 +4731,11 @@ use_preset_vocabulary: true
 煎	tsen*tsen
 翦	tsenq*tsenʔ
 剪	tsenq*tsenʔ
+鬋	tsenq*tsenʔ
 戩	tsenq*tsenʔ
 揃	tsenq*tsenʔ
 箭	tsenh*tsenh
 葥	tsenh*tsenh
-鬋	tsenh*tsenh
 蠽	tset*tset
 淺	tshenq*tsʰenʔ
 踐	dzenq*dzenʔ
@@ -4749,7 +4744,6 @@ use_preset_vocabulary: true
 諓	dzenq*dzenʔ
 禼	set*set
 契	set*set⬅️商祖
-逸	let*let⬅️逸逸，有序
 列	ret*ret⬅️陳列，行列；各；陳述
 孑	ket*ket
 遣	khenq*kʰenʔ
@@ -4825,7 +4819,6 @@ use_preset_vocabulary: true
 楄	b'en*bˤen
 蹁	b'en*bˤen
 扁	b'enq*bˤenʔ⬅️扁鵲
-辮	b'enq*bˤenʔ
 蹩	b'et*bˤet
 蛂	b'et*bˤet
 癟	b'et*bˤet
@@ -4882,7 +4875,7 @@ use_preset_vocabulary: true
 茾	kh'en*kʰˤen
 俔	kh'enh*kʰˤenh
 挈	kh'et*kʰˤet
-契	kh'et*kʰˤet⬅️刻
+契	kh'et*kʰˤet⬅️刻；契契，愁苦
 栔	kh'et*kʰˤet
 㼤	kh'et*kʰˤet
 弦	g'en*gˤen
@@ -4969,6 +4962,7 @@ use_preset_vocabulary: true
 綻	d'renh*dˤrenh
 棧	ts'renq*tsˤrenʔ⬅️小鐘
 察	tsh'ret*tsʰˤret⬅️嚴苛；彰明；清白，清明；深；至
+蔡	tsh'ret*tsʰˤret⬅️草
 棧	dz'renq*dzˤrenʔ⬅️編木制成的墊子
 間	k'ren*kˤren⬅️中間；頃刻；近來
 蕑	k'ren*kˤren
@@ -5117,7 +5111,7 @@ use_preset_vocabulary: true
 蔈	pew*pew
 摽	pew*pew⬅️驅逐
 飆	pew*pew
-杓	pew*pew⬅️勺柄
+杓	pew*pew⬅️勺柄；拉開
 剽	pewq*pewʔ⬅️末梢
 漂	phew*pʰew
 嘌	phew*pʰew
@@ -5229,6 +5223,7 @@ use_preset_vocabulary: true
 沼	kewq*kewʔ
 繳	kewk*kewk
 趬	khew*kʰew
+喬	khew*kʰew⬅️喬詰
 翹	gew*gew
 荍	gew*gew
 蕘	ngew*ŋew
@@ -5261,12 +5256,13 @@ use_preset_vocabulary: true
 馰	t'ewk*tˤewk
 魡	t'ewk*tˤewk
 靮	t'ewk*tˤewk
-杓	t'ewk*tˤewk⬅️標準；擊；靶心
+杓	t'ewk*tˤewk⬅️的
 芍	t'ewk*tˤewk⬅️鳧茈
 芀	d'ew*dˤew
 苕	d'ew*dˤew
 祒	d'ew*dˤew
 鞀	d'ew*dˤew
+髫	d'ew*dˤew
 蜩	d'ew*dˤew
 掉	d'ewh*dˤewh
 嬈	n'ewq*nˤewʔ
@@ -5275,19 +5271,20 @@ use_preset_vocabulary: true
 溺	n'ewh*nˤewh⬅️尿
 嫋	n'ewk*nˤewk
 溺	n'ewk*nˤewk⬅️溺水
-萷	s'ew*sˤew
 揱	s'ew*sˤew
 捎	s'ew*sˤew⬅️除；芟
 蛸	s'ew*sˤew⬅️蜱蛸、螵蛸，螳螂的卵塊
 梢	s'ew*sˤew⬅️流水衝激，梢溝
 跳	l'ew*lˤew
 挑	l'ew*lˤew⬅️撓挑，宛轉循環貌
+佻	l'ew*lˤew⬅️佻佻，獨行貌
+銚	l'ew*lˤew⬅️長矛
 窕	l'ewq*lˤewʔ
 誂	l'ewq*lˤewʔ
 挑	l'ewq*lˤewʔ⬅️挑撥，挑戰
 藋	l'ewh*lˤewh
 鑃	l'ewh*lˤewh
-翟	l'ewk*lˤewk
+翟	l'ewk*lˤewk⬅️舞具
 狄	l'ewk*lˤewk⬅️戎狄
 糴	l'ewk*lˤewk
 䊮	l'ewk*lˤewk
@@ -5317,6 +5314,7 @@ use_preset_vocabulary: true
 鐐	r'ew*rˤew
 轑	r'ew*rˤew⬅️轑陽，地名
 撩	r'ew*rˤew
+料	r'ew*rˤew⬅️捋；小鼓
 繚	r'ewq*rˤewʔ⬅️祭名；趙繚，長
 憭	r'ewq*rˤewʔ
 料	r'ewh*rˤewh
@@ -5334,7 +5332,7 @@ use_preset_vocabulary: true
 憿	k'ew*kˤew
 澆	k'ew*kˤew
 𣻏	k'ew*kˤew
-徼	k'ew*kˤew⬅️遮攔，截擊；求取；抄襲；激發
+徼	k'ew*kˤew⬅️遮攔，截擊；抄襲；激發
 僥	k'ew*kˤew⬅️僥倖，貪求
 驍	k'ew*kˤew
 皎	k'ewq*kˤewʔ
@@ -5343,7 +5341,7 @@ use_preset_vocabulary: true
 皦	k'ewq*kˤewʔ
 曒	k'ewq*kˤewʔ
 嬓	k'ewq*kˤewʔ
-徼	k'ewh*kˤewh⬅️邊界；巡邏；要塞
+徼	k'ewh*kˤewh⬅️邊界；巡邏；要塞；求取
 噭	k'ewh*kˤewh
 獥	k'ewh*kˤewh
 激	k'ewk*kˤewk
@@ -5353,7 +5351,6 @@ use_preset_vocabulary: true
 撽	kh'ewh*kʰˤewh
 皛	g'ewq*gˤewʔ
 檄	g'ewk*gˤewk
-獥	g'ewk*gˤewk
 薂	g'ewk*gˤewk
 䚫	g'ewk*gˤewk
 堯	ng'ew*ŋˤew
@@ -5370,7 +5367,6 @@ use_preset_vocabulary: true
 宎	q'ewq*ʔˤewʔ
 窈	q'ewq*ʔˤewʔ
 葽	q'ewq*ʔˤewʔ⬅️葽繞，草名
-㫏	q'ewq*ʔˤewʔ
 窔	q'ewh*ʔˤewh
 豹	p'rewh*pˤrewh
 摽	ph'rew*pʰˤrew⬅️拋棄
@@ -5431,7 +5427,7 @@ use_preset_vocabulary: true
 枇	piq*piʔ⬅️勺
 比	piq*piʔ⬅️比較
 䃾	pih*pih
-比	pih*pih⬅️輔助（及物）；每；先前；成例；比及
+比	pih*pih⬅️每；先前；成例；比及
 庇	pih*pih
 蔽	pis*pis⬅️蔽芾，小而茂密
 畀	pis*pis
@@ -5505,8 +5501,8 @@ use_preset_vocabulary: true
 伊	li*li
 彝	li*li
 侇	li*li
-夷	li*li⬅️鋤類農具；陳列；討伐；傷害；閹割；地名
-銕	li*li⬅️夷，鋤類農具
+夷	li*li⬅️農具；陳列；閹割；討伐
+銕	li*li⬅️夷，農具
 尸	lhi*l̥i⬅️主；陳列；承擔；楚月名
 屍	lhi*l̥i⬅️死屍
 鳲	lhi*l̥i
@@ -5589,7 +5585,6 @@ use_preset_vocabulary: true
 眉	mri*mri
 楣	mri*mri
 䉋	mrih*mrih
-娓	mrih*mrih⬅️順從
 致	trih*trih
 駤	trih*trih
 鷙	trih*trih⬅️抵
@@ -5637,7 +5632,6 @@ use_preset_vocabulary: true
 饐	qris*ʔris
 鷧	qris*ʔris
 撎	qris*ʔris
-蓖	p'i*pˤi
 螕	p'i*pˤi
 狴	p'i*pˤi
 閉	p'ih*pˤih⬅️關閉；禁止；插門閂的孔
@@ -5672,7 +5666,7 @@ use_preset_vocabulary: true
 泥	n'i*nˤi
 苨	n'iq*nˤiʔ
 禰	n'iq*nˤiʔ
-泥	n'iq*nˤiʔ⬅️泥泥，柔順；茂盛
+泥	n'iq*nˤiʔ⬅️泥泥，柔潤
 昵	n'iq*nˤiʔ
 迡	n'ih*nˤih
 替	nh'ih*n̥ˤih
@@ -5682,12 +5676,12 @@ use_preset_vocabulary: true
 濟	ts'iq*tsˤiʔ⬅️沾濕；暢通
 泲	ts'iq*tsˤiʔ⬅️地名
 濟	ts'ih*tsˤih⬅️停止；事成（不及物）；齊備
-齊	dz'i*dzˤi⬅️人名
+齊	dz'i*dzˤi⬅️中；適中；人名
 懠	dz'i*dzˤi
 蠐	dz'i*dzˤi⬅️蠐螬
 臍	dz'i*dzˤi
 薺	dz'iq*dzˤiʔ
-癠	dz'ih*dzˤih
+癠	dz'iq*dzˤiʔ
 壻	s'is*sˤis
 婿	s'is*sˤis
 綈	l'i*lˤi
@@ -5710,7 +5704,7 @@ use_preset_vocabulary: true
 鱧	r'iq*rˤiʔ
 澧	r'iq*rˤiʔ
 體	rh'iq*r̥ˤiʔ
-黎	C.r'i*C.rˤi⬅️國名
+黎	C.r'i*C.rˤi⬅️黏；國名
 稽	k'i*kˤi⬅️治；至；滑稽
 稽	k'iq*kˤiʔ⬅️考察；計算；相合
 稽	k'ih*kˤih⬅️稽留；準則
@@ -5736,8 +5730,8 @@ use_preset_vocabulary: true
 殪	q'is*ʔˤis
 曀	q'is*ʔˤis
 豷	q'is*ʔˤis
-皆	k'riq*kˤriʔ
-偕	k'riq*kˤriʔ
+皆	k'riq*kˤriʔ⬅️嘉美
+偕	k'riq*kˤriʔ⬅️嘉美
 屆	k'ris*kˤris
 楷	kh'riq*kʰˤriʔ
 㞒	h'ris*hˤris
@@ -5747,7 +5741,7 @@ use_preset_vocabulary: true
 珌	pik*pik
 鮅	pik*pik
 匹	phik*pʰik
-疋	phik*pʰik
+疋	phik*pʰik⬅️匹
 鵯	phik*pʰik
 怭	bik*bik
 邲	bik*bik
@@ -5805,14 +5799,13 @@ use_preset_vocabulary: true
 訊	singh*siŋh
 哂	singh*siŋh
 迅	singh*siŋh
-信	singh*siŋh⬅️相信；聽任；料到，及物
 悉	sik*sik
 怷	sik*sik⬅️悉
 膝	sik*sik
 寅	ling*liŋ
 蔩	ling*liŋ
 夤	ling*liŋ
-演	lingh*liŋh⬅️清洗
+演	lingh*liŋh⬅️清洗；閘門
 逸	lik*lik
 佚	lik*lik
 軼	lik*lik
@@ -5836,6 +5829,7 @@ use_preset_vocabulary: true
 鴥	wik*wik
 恤	whik*ẘik
 卹	whik*ẘik
+洫	whik*ẘik
 姻	qing*ʔiŋ
 婣	qing*ʔiŋ
 臆	qik*ʔik
@@ -5848,7 +5842,7 @@ use_preset_vocabulary: true
 密	mrik*mrik
 蔤	mrik*mrik
 鎮	tring*triŋ
-鎮	tringh*triŋh⬅️基礎；山鎮；鎮服；填星
+鎮	tringh*triŋh⬅️基礎；鎮服；安定；填星
 窒	trik*trik
 挃	trik*trik
 銍	trik*trik
@@ -5875,7 +5869,6 @@ use_preset_vocabulary: true
 蝨	srik*srik
 虱	srik*srik
 璱	srik*srik
-陳	lring*lriŋ⬅️國名、姓
 秩	lrik*lrik
 紩	lrik*lrik
 翐	lrik*lrik
@@ -5887,7 +5880,6 @@ use_preset_vocabulary: true
 矜	gring*griŋ
 憐	gring*griŋ⬅️同情，愛惜
 瘝	gring*griŋ
-洫	whrik*ẘrik
 抑	qrik*ʔrik
 閉	p'ik*pˤik⬅️阻隔；埋藏
 虙	p'ik*pˤik
@@ -6133,7 +6125,7 @@ use_preset_vocabulary: true
 駰	qrin*ʔrin
 乙	qrit*ʔrit
 鳦	qrit*ʔrit
-覕	pʰ'it*pʰˤit
+覕	ph'it*pʰˤit
 蠙	b'in*bˤin
 批	b'it*bˤit
 眠	m'in*mˤin
@@ -6212,7 +6204,7 @@ use_preset_vocabulary: true
 稔	nimq*nimʔ
 腍	nimq*nimʔ
 棯	nimq*nimʔ
-荏	nimq*nimʔ⬅️軟；荏苒
+荏	nimq*nimʔ⬅️軟
 𦷺	nimq*nimʔ
 諗	nhimq*n̥imʔ
 淰	nhimq*n̥imʔ
@@ -6563,7 +6555,7 @@ use_preset_vocabulary: true
 笥	lhyh*l̥əh
 䏤	lhyh*l̥əh
 司	lhy*l̥ə⬅️職守
-辭	sly*slə⬅️言詞；道歉；告訴；告辭；記載
+辭	sly*slə
 祠	sly*slə
 詞	sly*slə
 似	slyq*sləʔ
@@ -6575,7 +6567,7 @@ use_preset_vocabulary: true
 嗣	slyh*sləh
 食	slyh*sləh⬅️餵食；供品；宴請；給俸祿；利誘
 飼	slyh*sləh
-辭	slyh*sləh⬅️辭別，推辭，迴避；責備
+辭	slyh*sləh⬅️推辭，辭謝；辭退
 漦	mly*mlə⬅️滲流；涎沫
 釐	ry*rə
 厘	ry*rə
@@ -6600,7 +6592,7 @@ use_preset_vocabulary: true
 貍	C.ry*C.rə
 狸	C.ry*C.rə
 頤	jy*jə
-熙	jy*jə⬅️廣闊；興盛
+熙	jy*jə⬅️廣闊；熙熙
 圯	jy*jə
 顊	jy*jə
 㺿	jy*jə
@@ -6747,7 +6739,7 @@ use_preset_vocabulary: true
 鷾	qyh*ʔəh
 鄙	pryq*prəʔ
 丕	phry*pʰrə
-駓	phry*pʰrə
+駓	phry*pʰrə⬅️馬
 銔	phry*pʰrə
 伾	phry*pʰrə
 㔻	phry*pʰrə
@@ -6756,6 +6748,7 @@ use_preset_vocabulary: true
 䲹	bry*brə
 魾	bry*brə
 坯	bry*brə⬅️土丘
+駓	bry*brə⬅️走貌
 岯	bryq*brəʔ
 否	bryq*brəʔ⬅️閉塞、困厄
 痞	bryq*brəʔ⬅️凝滯、鬱結
@@ -6805,9 +6798,9 @@ use_preset_vocabulary: true
 史	sryq*srəʔ
 使	sryq*srəʔ
 駛	sryq*srəʔ
-使	sryh*srəh⬅️出使；使者
+使	sryh*srəh⬅️出使；使者；驅使
 治	lry*lrə⬅️理、爲，主動動詞；有秩序，形容詞
-治	lryh*lrəh⬅️已治，用作名詞（法度）；設置治所；求取；匹敵
+治	lryh*lrəh⬅️法度，名詞；已治，不及物；設置治所；求取；匹敵
 笞	lhry*l̥rə
 齝	lhry*l̥rə
 眙	lhryh*l̥rəh
@@ -6848,12 +6841,11 @@ use_preset_vocabulary: true
 脢	m'yq*mˤəʔ
 脄	m'yq*mˤəʔ
 挴	m'yq*mˤəʔ
-痗	m'yh*mˤəh⬅️病
+痗	m'yh*mˤəh
 海	mh'yq*m̥ˤəʔ
 悔	mh'yq*m̥ˤəʔ⬅️後悔，不及物；災禍
 晦	mh'yq*m̥ˤəʔ
 賄	mh'yq*m̥ˤəʔ
-痗	mh'yq*m̥ˤəʔ⬅️悔
 誨	mh'yh*m̥ˤəh
 悔	mh'yh*m̥ˤəh⬅️改悔，悔恨（某事），及物；《易》卦的外卦，即上三爻
 𠧩	mh'yh*m̥ˤəh⬅️《易》卦的外卦，即上三爻
@@ -6880,7 +6872,7 @@ use_preset_vocabulary: true
 渽	ts'y*tsˤə
 宰	ts'yq*tsˤəʔ
 載	ts'yq*tsˤəʔ⬅️年；祀
-載	ts'yh*tsˤəh⬅️記載；開始；施行；成功；安定；助詞；裝飾
+載	ts'yh*tsˤəh
 再	ts'yh*tsˤəh
 災	ts'yh*tsˤəh⬅️危害，動詞
 𩛥	ts'yh*tsˤəh
@@ -6901,7 +6893,6 @@ use_preset_vocabulary: true
 裁	dz'y*dzˤə
 䴭	dz'y*dzˤə
 在	dz'yq*dzˤəʔ
-載	dz'yh*dzˤəh⬅️事業
 酨	dz'yh*dzˤəh
 裁	dz'yh*dzˤəh⬅️名詞，樣式，體裁
 䚡	s'y*sˤə
@@ -7207,7 +7198,6 @@ use_preset_vocabulary: true
 嗇	nghryk*ŋ̊rək
 穡	nghryk*ŋ̊rək
 薔	nghryk*ŋ̊rək
-繬	nghryk*ŋ̊rək
 域	wryk*wrək
 緎	wryk*wrək
 棫	wryk*wrək
@@ -7238,7 +7228,7 @@ use_preset_vocabulary: true
 默	m'yk*mˤək
 嘿	m'yk*mˤək
 蟔	m'yk*mˤək
-冒	m'yk*mˤək⬅️冒犯；貪；嫉妒
+冒	m'yk*mˤək⬅️冒犯；貪
 薨	mh'yng*m̥ˤəŋ⬅️諸侯死
 𪈘	mh'yng*m̥ˤəŋ
 黑	mh'yk*m̥ˤək
@@ -7264,13 +7254,14 @@ use_preset_vocabulary: true
 橧	ts'yng*tsˤəŋ⬅️用柴薪堆造的住處
 䎖	ts'yng*tsˤəŋ
 則	ts'yk*tsˤək
+載	ts'yk*tsˤək⬅️裝載；成；設版築牆，不及物
 曾	dz'yng*dzˤəŋ⬅️曾經
 層	dz'yng*dzˤəŋ
 贈	dz'yngh*dzˤəŋh
 賊	dz'yk*dzˤək
 鰂	dz'yk*dzˤək
-載	dz'yk*dzˤək
-栽	dz'yk*dzˤək⬅️筑牆長版
+載	dz'yk*dzˤək⬅️所載；筑牆長版，名詞
+栽	dz'yk*dzˤək
 塞	s'yk*sˤək⬅️阻
 滕	l'yng*lˤəŋ
 騰	l'yng*lˤəŋ
@@ -7338,10 +7329,11 @@ use_preset_vocabulary: true
 非	pyj*pəj
 飛	pyj*pəj
 扉	pyj*pəj
-匪	pyj*pəj⬅️非
+匪	pyj*pəj⬅️非；行為不正
 誹	pyj*pəj
 餥	pyj*pəj
-匪	pyjq*pəjʔ⬅️篚；斐；彼
+斐	pyj*pəj⬅️姓
+匪	pyjq*pəjʔ⬅️篚；彼
 𠏿	pyjq*pəjʔ⬅️匪，彼
 篚	pyjq*pəjʔ
 棐	pyjq*pəjʔ
@@ -7355,6 +7347,7 @@ use_preset_vocabulary: true
 菲	phyjq*pʰəjʔ
 悱	phyjq*pʰəjʔ
 斐	phyjq*pʰəjʔ
+匪	phyjq*pʰəjʔ⬅️斐
 朏	phyjq*pʰəjʔ
 屁	phyjh*pʰəjh
 䊧	phyjh*pʰəjh
@@ -7417,7 +7410,7 @@ use_preset_vocabulary: true
 尸	lhyj*l̥əj⬅️神主牌
 肂	slys*sləs
 蕼	slys*sləs
-肆	slys*sləs⬅️陳列；店肆；顯明；先例；現在
+肆	slys*sləs⬅️陳列；店肆；先例；現在
 諡	mlys*mləs
 謚	mlys*mləs
 淚	rys*rəs
@@ -7482,8 +7475,8 @@ use_preset_vocabulary: true
 幃	wyj*wəj
 闈	wyj*wəj
 湋	wyj*wəj
+偉	wyj*wəj
 葦	wyjq*wəjʔ
-偉	wyjq*wəjʔ
 韡	wyjq*wəjʔ
 煒	wyjq*wəjʔ
 韙	wyjq*wəjʔ
@@ -7585,7 +7578,7 @@ use_preset_vocabulary: true
 擠	ts'yjq*tsˤəjʔ
 䍤	ts'yjq*tsˤəjʔ
 霽	ts'yjh*tsˤəjh
-穧	ts'yjh*tsˤəjh⬅️禾束
+穧	ts'yjh*tsˤəjh⬅️禾束，名詞
 濟	ts'yjh*tsˤəjh⬅️成就，達成，實現（及物）
 妻	tsh'yj*tsʰˤəj
 萋	tsh'yj*tsʰˤəj
@@ -7596,7 +7589,7 @@ use_preset_vocabulary: true
 妻	tsh'yjh*tsʰˤəjh⬅️嫁給；娶妻
 齊	dz'yj*dzˤəj
 嚌	dz'yjh*dzˤəjh
-穧	dz'yjh*dzˤəjh⬅️收割
+穧	dz'yjh*dzˤəjh⬅️收割，動詞
 齊	dz'yjh*dzˤəjh⬅️調劑；調味；差別；合金
 劑	dz'yjh*dzˤəjh
 𨣧	dz'yjh*dzˤəjh
@@ -7657,6 +7650,8 @@ use_preset_vocabulary: true
 𩎟	m'rys*mˤrəs
 齋	ts'ryj*tsˤrəj
 儕	dz'ryj*dzˤrəj
+皆	k'ryj*kˤrəj
+偕	k'ryj*kˤrəj
 階	k'ryj*kˤrəj
 喈	k'ryj*kˤrəj⬅️快；喈喈，鳥聲、鈴聲、和洽
 鶛	k'ryj*kˤrəj
@@ -7727,7 +7722,7 @@ use_preset_vocabulary: true
 脕	mynh*mənh
 文	mynh*mənh⬅️修飾；掩飾
 芴	myt*mət
-釁	mhynh*m̥ənh⬅️縫隙；缺點；爭端；獸奮力奔跑
+釁	mhynh*m̥ənh⬅️縫隙；缺點；獸奮力奔跑
 舋	mhynh*m̥ənh
 振	tyn*tən
 震	tyn*tən
@@ -7777,13 +7772,13 @@ use_preset_vocabulary: true
 夤	lynq*lənʔ⬅️脊肉
 戭	lynq*lənʔ
 胤	lynq*lənʔ
-演	lynq*lənʔ⬅️濕潤；水長流
+演	lynq*lənʔ⬅️濕潤
 酳	lynh*lənh
 朄	lynh*lənh
 引	lynh*lənh⬅️以引之繩
 靷	lynh*lənh
 佾	lyt*lət
-逸	lyt*lət⬅️逸豫
+逸	lyt*lət⬅️逸豫；逸逸，有序
 溢	lyt*lət
 侐	lyt*lət
 鎰	lyt*lət
@@ -8061,9 +8056,9 @@ use_preset_vocabulary: true
 風	pym*pəm
 楓	pym*pəm
 諷	pymh*pəmh
-鳳	bym*bəm
 渢	bym*bəm
 芃	bym*bəm
+鳳	bymh*bəmh
 斟	tym*təm
 審	stymq*stəmʔ
 瀋	thymq*tʰəmʔ
@@ -8459,9 +8454,9 @@ use_preset_vocabulary: true
 娵	tso*tso
 足	tsoh*tsoh⬅️使滿足，增益；過分
 趨	tsho*tsʰo
-趣	tsho*tsʰo⬅️趨
 取	tshoq*tsʰoʔ
-趨	tshoh*tsʰoh⬅️趣
+趨	tshoh*tsʰoh⬅️前往
+趣	tshoh*tsʰoh⬅️趨
 娶	tshoh*tsʰoh
 聚	dzoq*dzoʔ
 聚	dzoh*dzoh⬅️積蓄；謂眾；村落。名詞
@@ -8545,6 +8540,7 @@ use_preset_vocabulary: true
 鼩	go*go
 斪	go*go
 鴝	go*go
+鸜	go*go
 朐	go*go
 葋	go*go
 鮈	go*go
@@ -8557,6 +8553,7 @@ use_preset_vocabulary: true
 喁	ngo*ŋo
 湡	ngo*ŋo
 寓	ngoq*ŋoʔ⬅️處所，名詞
+遇	ngoh*ŋoh
 寓	ngoh*ŋoh⬅️寓居；寄託，動詞
 煦	hoq*hoʔ
 䧁	hoq*hoʔ
@@ -8577,7 +8574,6 @@ use_preset_vocabulary: true
 誅	tro*tro
 跦	tro*tro
 邾	tro*tro
-鴸	tro*tro
 袾	tro*tro
 蛛	tro*tro
 鼄	tro*tro
@@ -8603,7 +8599,6 @@ use_preset_vocabulary: true
 盨	sroq*sroʔ
 數	sroq*sroʔ⬅️計算；幾；分辨；數說；數落；稱道
 籔	sroq*sroʔ
-盨	sroq*sroʔ
 數	sroh*sroh
 捒	sroh*sroh
 屨	kroh*kroh
@@ -8615,7 +8610,6 @@ use_preset_vocabulary: true
 劬	gro*gro
 窶	groq*groʔ
 貗	groq*groʔ
-遇	ngroh*ŋroh
 掊	p'oq*pˤoʔ⬅️擊
 剖	ph'oq*pʰˤoʔ
 棓	ph'oq*pʰˤoʔ
@@ -8743,6 +8737,9 @@ use_preset_vocabulary: true
 堠	g'oh*gˤoh
 後	g'oh*gˤoh⬅️落於後
 齵	ng'o*ŋˤo
+偶	ng'oq*ŋˤoʔ
+耦	ng'oq*ŋˤoʔ
+藕	ng'oq*ŋˤoʔ
 腢	ng'oq*ŋˤoʔ
 㼴	ng'oq*ŋˤoʔ
 蚼	h'oq*hˤoʔ
@@ -8776,7 +8773,6 @@ use_preset_vocabulary: true
 菆	ts'ro*tsˤro
 棷	ts'ro*tsˤro⬅️木名
 齱	ts'ro*tsˤro
-掫	ts'roq*tsˤroʔ
 縐	ts'roh*tsˤroh
 皺	ts'roh*tsˤroh
 媰	ts'roh*tsˤroh
@@ -8800,9 +8796,6 @@ use_preset_vocabulary: true
 厚	g'roq*gˤroʔ
 逅	g'roh*gˤroh
 厚	g'roh*gˤroh⬅️厚度
-偶	ng'roq*ŋˤroʔ
-耦	ng'roq*ŋˤroʔ
-藕	ng'roq*ŋˤroʔ
 嘔	q'ro*ʔˤro⬅️唲嘔
 漚	q'roh*ʔˤroh
 封	pong*poŋ
@@ -8883,7 +8876,7 @@ use_preset_vocabulary: true
 趣	tshok*tsʰok⬅️促
 數	tshok*tsʰok⬅️稠密；細小
 從	dzong*dzoŋ⬅️隨從
-從	dzongh*dzoŋh⬅️放從；從者
+從	dzongh*dzoŋh⬅️放從；從者；同宗
 蜙	song*soŋ
 竦	songq*soŋʔ
 聳	songq*soŋʔ
@@ -8926,9 +8919,9 @@ use_preset_vocabulary: true
 綠	rok*rok
 菉	rok*rok
 騄	rok*rok
+錄	rok*rok
 龍	C.rong*C.roŋ
 瓏	C.rong*C.roŋ
-錄	C.rok*C.rok
 容	jong*joŋ
 蓉	jong*joŋ
 溶	jong*joŋ⬅️容貌；溶與；溶㵝
@@ -9012,7 +9005,7 @@ use_preset_vocabulary: true
 摐	tshrong*tsʰroŋ
 浞	dzrok*dzrok
 雙	srong*sroŋ
-數	srok*srok⬅️親密；屢次；數數，迫切
+數	srok*srok⬅️親密；屢次；快；數數，迫切
 鮦	lrongq*lroŋʔ
 傭	lhrong*l̥roŋ⬅️公平
 寵	rhongq*r̥oŋʔ
@@ -9059,12 +9052,13 @@ use_preset_vocabulary: true
 鶩	m'ok*mˤok
 楘	m'ok*mˤok
 東	t'ong*tˤoŋ
-凍	t'ong*tˤoŋ
+凍	t'ong*tˤoŋ⬅️冰
 涷	t'ong*tˤoŋ
 蝀	t'ong*tˤoŋ
 棟	t'ong*tˤoŋ⬅️木名
 蕫	t'ongq*tˤoŋʔ
 董	t'ongq*tˤoŋʔ
+凍	t'ongh*tˤoŋh
 棟	t'ongh*tˤoŋh
 䍶	t'ongh*tˤoŋh
 湩	t'ongh*tˤoŋh
@@ -9106,6 +9100,7 @@ use_preset_vocabulary: true
 𢊕	ts'ongq*tsˤoŋʔ
 縱	ts'ongq*tsˤoŋʔ⬅️縱縱，急遽貌
 稯	ts'ongq*tsˤoŋʔ
+從	ts'ongq*tsˤoŋʔ⬅️從從，高大貌
 傯	ts'ongh*tsˤoŋh
 鏃	ts'ok*tsˤok
 聰	tsh'ong*tsʰˤoŋ
@@ -9173,7 +9168,6 @@ use_preset_vocabulary: true
 龐	r'ong*rˤoŋ⬅️龐龐，高而壯
 弄	r'ongq*rˤoŋʔ
 籠	r'ongq*rˤoŋʔ⬅️盛土器
-鹿	r'ok*rˤok
 漉	r'ok*rˤok
 淥	r'ok*rˤok
 蔍	r'ok*rˤok
@@ -9186,6 +9180,7 @@ use_preset_vocabulary: true
 䍡	r'ok*rˤok
 娽	r'ok*rˤok
 蠪	C.r'ong*C.rˤoŋ
+鹿	C.r'ok*C.rˤok
 祿	C.r'ok*C.rˤok
 禄	C.r'ok*C.rˤok
 麓	C.r'ok*C.rˤok
@@ -9436,7 +9431,7 @@ use_preset_vocabulary: true
 瑣	s'ojq*sˤojʔ
 璅	s'ojq*sˤojʔ⬅️鎖
 惰	l'ojq*lˤojʔ
-墮	l'ojq*lˤojʔ⬅️惰
+墮	l'ojq*lˤojʔ⬅️惰；落
 墯	l'ojq*lˤojʔ
 嶞	l'ojq*lˤojʔ
 嫷	l'ojq*lˤojʔ
@@ -9516,7 +9511,7 @@ use_preset_vocabulary: true
 笲	bon*bon
 蘩	bon*bon
 軬	bonq*bonʔ
-飯	bonh*bonh⬅️名詞，一頓飯
+飯	bonh*bonh⬅️名詞，一頓飯；手大指的最下處
 飰	bonh*bonh
 瞂	bot*bot
 樠	mon*mon
@@ -9740,6 +9735,7 @@ use_preset_vocabulary: true
 柭	b'ot*bˤot
 胈	b'ot*bˤot
 茇	b'ot*bˤot
+拔	b'ot*bˤot⬅️突然
 瞞	m'on*mˤon
 滿	m'onq*mˤonʔ
 斷	t'onq*tˤonʔ⬅️使動，折斷；斷絕；斬殺；區分
@@ -9777,7 +9773,7 @@ use_preset_vocabulary: true
 鑽	ts'onh*tsˤonh⬅️鑽孔工具；矛刃、矢鏃
 䂎	ts'onh*tsˤonh
 繓	ts'ot*tsˤot
-撮	ts'ot*tsˤot⬅️會撮，頸椎；一說髮髻
+撮	ts'ot*tsˤot⬅️會撮，頸椎
 爨	tsh'on*tsʰˤon⬅️燒火做飯
 爨	tsh'onh*tsʰˤonh⬅️燒火做飯的人；灶
 撮	tsh'ot*tsʰˤot
@@ -9849,7 +9845,7 @@ use_preset_vocabulary: true
 莞	g'on*gˤon
 雚	g'on*gˤon
 雈	g'on*gˤon
-萑	g'on*gˤon⬅️蘆類
+萑	g'on*gˤon⬅️貓頭鷹；蘆類
 浣	g'onq*gˤonʔ
 澣	g'onq*gˤonʔ
 鯇	g'onq*gˤonʔ
@@ -10206,7 +10202,6 @@ use_preset_vocabulary: true
 抽	lhruh*l̥ruh⬅️拔
 氿	kruq*kruʔ
 軌	kruq*kruʔ
-軓	kruq*kruʔ
 匭	kruq*kruʔ
 簋	kruq*kruʔ
 厬	kruq*kruʔ
@@ -10434,7 +10429,7 @@ use_preset_vocabulary: true
 鼨	tung*tuŋ
 潨	tung*tuŋ
 潀	tung*tuŋ
-祝	tuk*tuk⬅️祭祀時司禮儀的人
+祝	tuk*tuk
 𥙐	tuk*tuk
 鑄	tuk*tuk
 叔	stuk*stuk⬅️挖掘；拾取
@@ -10468,12 +10463,12 @@ use_preset_vocabulary: true
 肜	lung*luŋ
 儥	luk*luk
 鬻	luk*luk⬅️儥
-隆	rung*ruŋ
 穋	ruk*ruk
 鵱	ruk*ruk
 稑	ruk*ruk
 鯥	ruk*ruk
 𩣱	ruk*ruk
+隆	C.rung*C.ruŋ
 癃	C.rung*C.ruŋ
 六	C.ruk*C.ruk
 陸	C.ruk*C.ruk
@@ -10489,7 +10484,6 @@ use_preset_vocabulary: true
 宫	kung*kuŋ
 躳	kung*kuŋ
 躬	kung*kuŋ
-𦥑	kuk*kuk
 匊	kuk*kuk
 菊	kuk*kuk
 掬	kuk*kuk
@@ -10516,7 +10510,7 @@ use_preset_vocabulary: true
 中	trung*truŋ
 忠	trung*truŋ
 衷	trung*truŋ
-中	trungh*truŋh⬅️射中；值得；傷害
+中	trungh*truŋh⬅️射中；值得；傷害；簿書
 衷	trungh*truŋh⬅️恰當；中斷
 竹	truk*truk
 筑	truk*truk
@@ -10786,7 +10780,7 @@ use_preset_vocabulary: true
 櫑	r'ujh*rˤujh⬅️𥣬
 𥣬	r'ujh*rˤujh
 蘱	r'us*rˤus
-纇	r'us*rˤus
+纇	C.r'us*C.rˤus
 瑰	k'uj*kˤuj
 櫰	k'uj*kˤuj
 傀	k'uj*kˤuj
@@ -10901,10 +10895,11 @@ use_preset_vocabulary: true
 鶉	dun*dun
 醇	dun*dun
 淳	dun*dun
-錞	dun*dun⬅️錞于
+錞	dun*dun
 漘	dun*dun
 𦎫	dun*dun
 脣	dun*dun
+屯	dun*dun⬅️屯留
 犉	nun*nun
 閏	nunh*nunh
 潤	nunh*nunh
@@ -10938,7 +10933,7 @@ use_preset_vocabulary: true
 循	slun*slun
 訹	slut*slut
 盾	mlunq*mlunʔ
-楯	mlunq*mlunʔ⬅️盾
+楯	mlunq*mlunʔ⬅️盾；欄杆橫木
 揗	mlunq*mlunʔ
 吮	mlunq*mlunʔ
 术	mlut*mlut⬅️秫
@@ -10990,7 +10985,7 @@ use_preset_vocabulary: true
 郡	gunh*gunh
 倔	gut*gut
 屈	gut*gut⬅️短；竭盡
-詘	gut*gut⬅️聲音戛然而止
+詘	gut*gut⬅️聲音戛然而止；充詘，得意忘形
 掘	gut*gut
 齫	ngunq*ŋunʔ
 熏	hun*hun⬅️灼燒
@@ -11257,7 +11252,6 @@ use_preset_vocabulary: true
 枘	nyps*nəps
 深	lhum*l̥um
 冞	lhum*l̥um
-䍘	lhum*l̥um
 深	lhumh*l̥umh⬅️深度
 肄	lyps*ləps⬅️習
 肆	slyps*sləps
@@ -11283,7 +11277,7 @@ use_preset_vocabulary: true
 窨	qum*ʔum
 堷	qum*ʔum
 飲	qumq*ʔumʔ
-陰	qumh*ʔumh⬅️遮蓋；隱蔽；埋藏
+陰	qumh*ʔumh⬅️遮蓋；埋藏
 蔭	qumh*ʔumh⬅️遮蓋；隱蔽
 廕	qumh*ʔumh⬅️遮蔽；庇護
 飲	qumh*ʔumh⬅️使飲；宴請；滿足
@@ -11309,7 +11303,6 @@ use_preset_vocabulary: true
 醓	th'umq*tʰˤumʔ
 𣤶	th'umq*tʰˤumʔ
 髧	d'umq*dˤumʔ
-薱	d'yps*dˤəps
 㬣	d'yps*dˤəps⬅️茂盛
 内	n'yps*nˤəps
 內	n'yps*nˤəps
